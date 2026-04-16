@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Go$afar Bharat — Atithi Devo Bhava | Luxury Travel & Cultural Discovery</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Explore the spirit of India with Go$afar. Royal palaces, serene backwaters, and Himalayan adventures await. Discover Bharat like never before.">
+    <meta name="keywords" content="travel india, luxury travel bharat, udaipur luxury, kerala backwaters, leh ladakh, GoSafar India">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://username.github.io/gosafar/">
+    <meta property="og:title" content="Go$afar Bharat — Atithi Devo Bhava | Luxury Travel">
+    <meta property="og:description" content="Explore the spirit of India with Go$afar. Royal palaces, serene backwaters, and Himalayan adventures await.">
+    <meta property="og:image" content="images/hero_rajasthan.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Go$afar Bharat — Atithi Devo Bhava">
+    <meta property="twitter:description" content="Explore the spirit of India with Go$afar. Royal palaces, serene backwaters, and Himalayan adventures await.">
+    <meta property="twitter:image" content="images/hero_rajasthan.jpg">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🪔</text></svg>">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ── NAVIGATION ── -->
+    <nav id="main-nav">
+        <div class="nav-container">
+            <a class="logo" href="#">Go<span>$</span>afar Bharat</a>
+            
+            <div class="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#destinations">Bharat Darshan</a></li>
+                    <li><a href="#packages">Royal Packages</a></li>
+                    <li><a href="#trips">My Journeys</a></li>
+                </ul>
+            </div>
+
+            <div class="nav-actions">
+                <div class="ist-clock" id="ist-clock-nav">
+                    <span class="pulse-dot"></span>
+                    <span class="time-display">--:--:-- IST</span>
+                </div>
+                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle dark mode">🌙</button>
+                <button class="btn btn-outline" id="login-btn">Log in</button>
+                <button class="btn btn-primary" id="signup-btn">Get Started</button>
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- ── HERO SECTION ── -->
+        <section class="hero" id="home">
+            <div class="hero-overlay"></div>
+            <div class="container hero-wrapper">
+                <div class="hero-content">
+                    <div class="badge fade-in">🙏 &nbsp;Atithi Devo Bhava — Experiencing India Since 2012</div>
+                    <h1 class="fade-in-up">Discover the Soul of<br><em>Bharat & <span>$</span>afar</em></h1>
+                    <p class="fade-in-up delay-1">From the royal palaces of Rajasthan to the serene backwaters of Kerala — experience handpicked Indian luxury with our signature hospitality.</p>
+                    <div class="hero-btns fade-in-up delay-2">
+                        <a href="#destinations" class="btn btn-large btn-primary">🏰 Start Your Darshan</a>
+                        <button class="btn btn-large btn-video" id="play-demo">▶ Watch Bharat Demo</button>
+                    </div>
+                </div>
+                
+                <div class="hero-visual fade-in-right">
+                    <div class="visual-stack">
+                        <div class="visual-card main-card">
+                            <div class="card-img" style="background-image: url('images/hero_rajasthan.jpg')"></div>
+                            <span class="card-tag">Royal Rajasthan</span>
+                            <h3>Udaipur Palaces</h3>
+                        </div>
+                        <div class="visual-card sub-card-1">
+                            <div class="card-img" style="background-image: url('images/goa_beach_luxury.jpg')"></div>
+                            <h3>Serene Goa</h3>
+                        </div>
+                        <div class="visual-card sub-card-2">
+                            <div class="card-img" style="background-image: url('images/kashmir_gulmarg_snow.jpg')"></div>
+                            <h3>Gulmarg Paradise</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── SEARCH BAR ── -->
+        <section class="search-wrap">
+            <div class="container">
+                <form class="search-form" id="main-search">
+                    <div class="form-group">
+                        <label for="dest-input">Where to in Bharat?</label>
+                        <input type="text" id="dest-input" placeholder="e.g. Kerala, Leh, Jaipur...">
+                    </div>
+                    <div class="form-divider"></div>
+                    <div class="form-group">
+                        <label for="checkin">Check In</label>
+                        <input type="date" id="checkin">
+                    </div>
+                    <div class="form-divider"></div>
+                    <div class="form-group">
+                        <label for="guests">Travellers</label>
+                        <select id="guests">
+                            <option value="2">2 Adults</option>
+                            <option value="4">Family (4+)</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-search">Search Bharat</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- ── DESTINATIONS ── -->
+        <section class="section" id="destinations">
+            <div class="container">
+                <header class="section-header">
+                    <div class="header-text">
+                        <h2 class="section-title">Trending <em>Destinations</em></h2>
+                        <p class="section-subtitle">Experience the magic of the subcontinent this season</p>
+                    </div>
+                    <div class="filter-row">
+                        <button class="filter-btn active" data-category="all">All</button>
+                        <button class="filter-btn" data-category="luxury">Royal</button>
+                        <button class="filter-btn" data-category="cultural">Heritage</button>
+                        <button class="filter-btn" data-category="adventure">Adventure</button>
+                    </div>
+                </header>
+                <div class="destination-grid" id="dest-grid">
+                    <!-- Loaded dynamically -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ── PACKAGES ── -->
+        <section class="section bg-light" id="packages">
+            <div class="container">
+                <header class="section-header text-center">
+                    <h2 class="section-title">Royal <em>Packages</em></h2>
+                    <p class="section-subtitle">Curated Indian journeys for the modern maharajah</p>
+                </header>
+                <div class="package-grid">
+                    <div class="package-card">
+                        <div class="package-img" style="background-image: url('images/kashmir_gulmarg_snow.jpg')">
+                            <span class="package-badge">Limited Offer</span>
+                        </div>
+                        <div class="package-body">
+                            <div class="package-meta">5 Days • 4 Nights</div>
+                            <h3>Kashmir Heaven</h3>
+                            <p>Stay in heritage houseboats and visit the snow-capped peaks of Gulmarg.</p>
+                            <div class="package-footer">
+                                <div class="price">From <span>₹45,000</span></div>
+                                <button class="btn btn-terra">Book Now</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="package-card">
+                        <div class="package-img" style="background-image: url('images/goa_beach_luxury.jpg')">
+                            <span class="package-badge">Popular</span>
+                        </div>
+                        <div class="package-body">
+                            <div class="package-meta">4 Days • 3 Nights</div>
+                            <h3>Coastal Bliss</h3>
+                            <p>Experience the Portuguese heritage and pristine beaches of South Goa.</p>
+                            <div class="package-footer">
+                                <div class="price">From <span>₹28,000</span></div>
+                                <button class="btn btn-terra">Book Now</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="package-card">
+                        <div class="package-img" style="background-image: url('images/udaipur_palace_royal.jpg')">
+                            <span class="package-badge">Royal Experience</span>
+                        </div>
+                        <div class="package-body">
+                            <div class="package-meta">7 Days • 6 Nights</div>
+                            <h3>Royal Rajasthan</h3>
+                            <p>A journey through the Golden City, the Blue City, and the City of Lakes.</p>
+                            <div class="package-footer">
+                                <div class="price">From <span>₹62,000</span></div>
+                                <button class="btn btn-terra">Book Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ── EXPERIENCES ── -->
+        <section class="section" id="experiences">
+            <div class="container split-layout">
+                <div class="split-visual">
+                    <div class="experience-gallery">
+                        <div class="img-large" style="background-image: url('https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&q=80&w=800')"></div>
+                        <div class="img-small" style="background-image: url('images/indian_cooking_experience.jpg')"></div>
+                    </div>
+                </div>
+                <div class="split-content">
+                    <div class="badge">Cultural Immersion</div>
+                    <h2 class="section-title">Beyond the <em>Usual Safar</em></h2>
+                    <p class="section-subtitle">We don't just show you India; we help you live it through curated experiences that stay with you forever.</p>
+                    <ul class="experience-list">
+                        <li>
+                            <div class="exp-icon">🪘</div>
+                            <div class="exp-text">
+                                <h4>Sacred Ceremonies</h4>
+                                <p>Attend the private Ganga Aarti in Varanasi with our local heritage experts.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="exp-icon">🍲</div>
+                            <div class="exp-text">
+                                <h4>Royal Kitchens</h4>
+                                <p>Learn secret family recipes from Rajput descendants in their palace kitchens.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── FEATURES ── -->
+        <section class="section bg-light" id="features">
+            <div class="container">
+                <header class="section-header center-align">
+                    <h2 class="section-title">Why <em>Go$afar Bharat</em></h2>
+                    <p class="section-subtitle">Redefining luxury travel through the lens of Indian hospitality.</p>
+                </header>
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🏨</div>
+                        <h3>Heritage Stays</h3>
+                        <p>Access to handpicked palaces and havelis not available on standard booking platforms.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🚗</div>
+                        <h3>Ethical Safar</h3>
+                        <p>Our fleet is 40% electric, and we support local artisans in every destination we visit.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🛡️</div>
+                        <h3>Zero Worry</h3>
+                        <p>24/7 on-ground concierge to handle every detail from SIM cards to last-minute VIP entries.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── MY JOURNEYS (DASHBOARD) ── -->
+        <section class="section" id="trips">
+            <div class="container">
+                <header class="section-header">
+                    <div class="header-text">
+                        <h2 class="section-title">My <em>Journeys</em></h2>
+                        <p class="section-subtitle">Your upcoming and past Indian adventures.</p>
+                    </div>
+                </header>
+                <div class="trips-list">
+                    <div class="trip-item">
+                        <div class="trip-info">
+                            <div class="trip-emoji">🐯</div>
+                            <div>
+                                <h4>Wildlife Safari</h4>
+                                <p>Ranthambore National Park • Oct 20-25</p>
+                            </div>
+                        </div>
+                        <div class="trip-progress-container">
+                            <div class="progress-meta"><span>Itinerary Ready</span><span>80%</span></div>
+                            <div class="progress-track"><div class="progress-fill" style="width: 80%"></div></div>
+                        </div>
+                        <span class="status-badge upcoming">Upcoming</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── FAQ SECTION ── -->
+        <section class="section bg-light" id="faq">
+            <div class="container">
+                <div class="faq-row">
+                    <div class="faq-header">
+                        <div class="badge">Support</div>
+                        <h2 class="section-title">Common <em>Queries</em></h2>
+                        <p class="section-subtitle">Everything you need to know about your Bharat Darshan.</p>
+                    </div>
+                    <div class="faq-list">
+                        <div class="faq-item">
+                            <div class="faq-question">Best time to visit Rajasthan? <span class="faq-toggle">+</span></div>
+                            <div class="faq-answer">October to March is ideal. The weather is pleasant for palace visits and desert safaris.</div>
+                        </div>
+                        <div class="faq-item">
+                            <div class="faq-question">Is travel insurance included? <span class="faq-toggle">+</span></div>
+                            <div class="faq-answer">All our Royal Packages include comprehensive travel and medical insurance for a worry-free safar.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── NEWSLETTER ── -->
+        <section class="container">
+            <div class="newsletter-card">
+                <div class="nl-text">
+                    <h2>Join the <em>Darshan</em></h2>
+                    <p>Get exclusive early access to heritage festive tours and seasonal travel guides.</p>
+                </div>
+                <form class="nl-form" id="newsletter-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+                    <input type="email" name="email" placeholder="Your royal email..." required>
+                    <button type="submit">Join</button>
+                </form>
+                <div class="nl-decoration">🪔</div>
+            </div>
+        </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a class="logo" href="#">Go<span>$</span>afar Bharat</a>
+                    <p>India's leading luxury travel curator. We believe in Atithi Devo Bhava — every guest is a God.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 Go$afar Bharat. Proudly Indian.</span>
+                <div class="ist-clock" id="ist-clock-footer">
+                    <span class="time-display">--:--:-- IST</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <div id="destination-modal" class="modal-overlay">
+        <div class="modal-card modal-wide">
+            <button class="modal-close" id="dest-modal-close" aria-label="Close modal">&times;</button>
+            <div class="modal-dest-banner" id="modal-dest-banner"></div>
+            <div class="modal-body-content">
+                <div class="modal-dest-header">
+                    <div class="header-left">
+                        <h2 id="modal-dest-name">Destination Name</h2>
+                        <p id="modal-dest-loc">Location, India</p>
+                    </div>
+                    <div class="header-right">
+                        <div class="dest-price-tag">From <span id="modal-dest-price">₹0</span></div>
+                        <div class="dest-duration-tag" id="modal-dest-duration">0 Days • 0 Nights</div>
+                    </div>
+                </div>
+                
+                <div class="modal-dest-info">
+                    <h3>Experience Highlights</h3>
+                    <p id="modal-dest-desc">Description of the experience goes here.</p>
+                </div>
+
+                <div class="modal-dest-itinerary-wrap">
+                    <h3>Planned Itinerary</h3>
+                    <ul id="modal-dest-itinerary" class="itinerary-list">
+                        <!-- Dynamic content -->
+                    </ul>
+                </div>
+
+                <div class="modal-actions">
+                    <button class="btn btn-primary btn-block" id="dest-to-booking">Proceed to Booking</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="booking-modal" class="modal-overlay">
+        <div class="modal-card">
+            <button class="modal-close" id="booking-close" aria-label="Close modal">&times;</button>
+            <div class="modal-header">
+                <h2>Royal <em>Booking</em></h2>
+                <p>Reserve your next extraordinary Indian journey.</p>
+            </div>
+            <div class="booking-summary">
+                <div class="summary-row"><span>Journey:</span> <strong id="booking-pkg-name">--</strong></div>
+                <div class="summary-row"><span>Total:</span> <strong id="booking-pkg-price">--</strong></div>
+            </div>
+            <form class="modal-form" id="booking-form">
+                <div class="form-group"><label>Full Name</label><input type="text" placeholder="Aditya Singh" required></div>
+                <div class="form-group"><label>Phone</label><input type="tel" placeholder="+91 98765 43210" required></div>
+                
+                <div class="payment-divider"><span>Secure Mock Payment</span></div>
+                <div class="form-group"><label>Card Details</label><input type="text" placeholder="4242 •••• •••• ••••" required></div>
+                <button type="submit" class="btn btn-primary btn-block" id="pay-submit">Complete Payment & Book</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- AI Assistant -->
+    <div id="ai-assistant">
+        <button id="ai-toggle" class="ai-button" aria-label="Open AI Assistant">🪔 GoSafar AI</button>
+        <div id="ai-chat-card" class="ai-chat-card">
+            <div class="ai-chat-header"><h3>GoSafar Assistant</h3><button id="ai-close" aria-label="Close AI Assistant">&times;</button></div>
+            <div id="ai-messages" class="ai-messages">
+                <div class="msg ai-msg">Namaste! How can I help you explore Bharat today?</div>
+            </div>
+            <div class="ai-chat-footer">
+                <div id="ai-key-notice" style="font-size:0.7rem; color:var(--mist); margin-bottom:0.5rem;">Demo mode enabled.</div>
+                <div class="ai-input-wrap">
+                    <input type="text" id="ai-input" placeholder="Ask about Kerala, Ladakh...">
+                    <button id="ai-send" class="ai-send-btn">➔</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="toast" class="toast"></div>
+
+    <div id="auth-modal" class="modal-overlay">
+        <div class="modal-card">
+            <button class="modal-close" id="modal-close" aria-label="Close modal">&times;</button>
+            <div class="modal-header"><h2 id="modal-title">Namaste</h2><p id="modal-subtitle">Welcome back to GoSafar.</p></div>
+            <form class="modal-form" id="auth-form">
+                <input type="email" id="auth-email" placeholder="Email" required>
+                <input type="password" id="auth-password" placeholder="Password" required>
+                <div id="name-group" style="display:none;"><input type="text" id="auth-name" placeholder="Name"></div>
+                <button type="submit" id="auth-submit" class="btn btn-primary btn-block">Log In</button>
+            </form>
+            <div class="modal-footer"><p id="modal-toggle-text">New here? <a href="#" id="auth-toggle">Join Journey</a></p></div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
